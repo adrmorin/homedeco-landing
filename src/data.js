@@ -5,15 +5,21 @@ export const projects = [
     "photos": [
       {
         "src": "p01a.jpg",
-        "label": "On site"
+        "label": "On site",
+        "w": 647,
+        "h": 1400
       },
       {
         "src": "p01c.jpg",
-        "label": "Installation"
+        "label": "Installation",
+        "w": 924,
+        "h": 1214
       },
       {
         "src": "p01d-finished.webp",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1086,
+        "h": 1448
       }
     ]
   },
@@ -23,15 +29,21 @@ export const projects = [
     "photos": [
       {
         "src": "p02a.jpg",
-        "label": "Installation"
+        "label": "Installation",
+        "w": 647,
+        "h": 1400
       },
       {
         "src": "p02b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 924,
+        "h": 1336
       },
       {
         "src": "p02c-finished.webp",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 853,
+        "h": 1844
       }
     ]
   },
@@ -41,15 +53,21 @@ export const projects = [
     "photos": [
       {
         "src": "p03a.jpg",
-        "label": "Installation"
+        "label": "Installation",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p03b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p03d.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 647,
+        "h": 1400
       }
     ]
   },
@@ -59,15 +77,21 @@ export const projects = [
     "photos": [
       {
         "src": "p04a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1400,
+        "h": 1004
       },
       {
         "src": "p04b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p04c.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       }
     ]
   },
@@ -77,11 +101,15 @@ export const projects = [
     "photos": [
       {
         "src": "p05a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 924,
+        "h": 1279
       },
       {
         "src": "p05b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 647,
+        "h": 1400
       }
     ]
   },
@@ -91,15 +119,21 @@ export const projects = [
     "photos": [
       {
         "src": "p06a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p06b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p06c-finished.webp",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1086,
+        "h": 1448
       }
     ]
   },
@@ -109,15 +143,21 @@ export const projects = [
     "photos": [
       {
         "src": "p07a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p07b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p07c.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       }
     ]
   },
@@ -127,15 +167,21 @@ export const projects = [
     "photos": [
       {
         "src": "p08a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p08b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p08c.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       }
     ]
   },
@@ -145,15 +191,21 @@ export const projects = [
     "photos": [
       {
         "src": "p09a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       },
       {
         "src": "p09b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1256,
+        "h": 1400
       },
       {
         "src": "p09c.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1077,
+        "h": 1400
       }
     ]
   },
@@ -163,11 +215,15 @@ export const projects = [
     "photos": [
       {
         "src": "p10a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 654,
+        "h": 1400
       },
       {
         "src": "p10b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1400,
+        "h": 654
       }
     ]
   },
@@ -177,11 +233,15 @@ export const projects = [
     "photos": [
       {
         "src": "p11a.jpg",
-        "label": "On site"
+        "label": "On site",
+        "w": 1400,
+        "h": 653
       },
       {
         "src": "p11b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 654,
+        "h": 1400
       }
     ]
   },
@@ -191,15 +251,21 @@ export const projects = [
     "photos": [
       {
         "src": "p12b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1178,
+        "h": 1400
       },
       {
         "src": "p12c.jpg",
-        "label": "Installation"
+        "label": "Installation",
+        "w": 1400,
+        "h": 1400
       },
       {
         "src": "p12d.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1173,
+        "h": 1600
       }
     ]
   },
@@ -209,11 +275,15 @@ export const projects = [
     "photos": [
       {
         "src": "p13a.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1253,
+        "h": 1400
       },
       {
         "src": "p13b.jpg",
-        "label": "Finished"
+        "label": "Finished",
+        "w": 1050,
+        "h": 1400
       }
     ]
   }
@@ -221,39 +291,66 @@ export const projects = [
 export const gallery = [
   {
     "src": "g-slats.jpg",
-    "alt": "Wood slat wall with warm lighting"
+    "alt": "Wood slat wall with warm lighting",
+    "projectIndex": 8,
+    "w": 1435,
+    "h": 1600
   },
   {
     "src": "g-gold.jpg",
-    "alt": "Gold and black wallpaper feature wall"
+    "alt": "Gold and black wallpaper feature wall",
+    "projectIndex": 7,
+    "w": 1200,
+    "h": 1600
   },
   {
     "src": "g-entry.jpg",
-    "alt": "Entryway with feature wall"
+    "alt": "Entryway with feature wall",
+    "projectIndex": 8,
+    "w": 1200,
+    "h": 1600
   },
   {
     "src": "g-dining.jpg",
-    "alt": "Dining area with decorative wall"
+    "alt": "Dining area with decorative wall",
+    "projectIndex": 6,
+    "w": 1200,
+    "h": 1600
   },
   {
     "src": "g-lobby.jpg",
-    "alt": "Lobby with feature wall"
+    "alt": "Lobby with feature wall",
+    "projectIndex": 11,
+    "w": 1346,
+    "h": 1600
   },
   {
     "src": "g-salon.jpg",
-    "alt": "Living room with decorative wall"
+    "alt": "Living room with decorative wall",
+    "projectIndex": 2,
+    "w": 1200,
+    "h": 1600
   },
   {
     "src": "g-bar-finished.webp",
-    "alt": "Bar area with backlit wall"
+    "alt": "Bar area with backlit wall",
+    "projectIndex": 0,
+    "w": 1094,
+    "h": 1437
   },
   {
     "src": "g-bedroom.jpg",
-    "alt": "Bedroom with accent wall"
+    "alt": "Bedroom with accent wall",
+    "projectIndex": 4,
+    "w": 924,
+    "h": 1279
   },
   {
     "src": "g-conference.jpg",
-    "alt": "Conference room with feature wall"
+    "alt": "Conference room with feature wall",
+    "projectIndex": 3,
+    "w": 1200,
+    "h": 1600
   }
 ];
 export const steps = [
